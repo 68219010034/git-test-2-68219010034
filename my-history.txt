@@ -1,0 +1,4 @@
+* a14a4cf Add edit by Worapichcha
+* 395fc23 Update version to 1.5 by team
+* 2fd166a Update README with Git workflow instructions
+* f019cb6 Initial commit
